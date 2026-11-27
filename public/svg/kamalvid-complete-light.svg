@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="777" height="182" viewBox="0 0 777 182" fill="none">
+  <defs>
+    <linearGradient id="k" x1="0" y1="0" x2="170" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4EA8FF"/>
+      <stop offset="1" stop-color="#1B4FA8"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="170" height="170" rx="44" fill="url(#k)"/>
+  <path d="M69 57C69 53.7 72.6 51.7 75.2 53.5L123 87.8C125.4 89.6 125.4 93.2 123 95L75.2 129.3C72.6 131.1 69 129.1 69 125.8V57Z" fill="#fff"/>
+  <text x="214" y="118" fill="#111" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="650" letter-spacing="-3">Kamalvid</text>
+</svg>
