@@ -224,8 +224,8 @@ export function generateWebAppSchema(locale: 'en' | 'fr' | 'ar'): WebApplication
     inLanguage: locale,
     image: SEO_OG_IMAGE.url,
     author: {
-      '@type': 'Person',
-      name: 'Cristian Olivera',
+      '@type': 'Organization',
+      name: 'Kamalvid',
       url: baseUrl,
     },
     featureList: features,
@@ -239,7 +239,7 @@ export function generateOrganizationSchema(): OrganizationSchema {
     name: 'kamalvid',
     url: SEO_BASE_URL,
     logo: SEO_ICON_ABSOLUTE.logo,
-    sameAs: ['https://github.com/CristianOlivera1/openvid'],
+    sameAs: ['https://github.com/drkamel17/kamalvid'],
   };
 }
 

@@ -153,6 +153,6 @@ Open [http://localhost:3000](http://localhost:3000)
 Contributions are welcome!
 
 ## Contributors
-<a href="https://github.com/CristianOlivera1/openvid/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=CristianOlivera1/openvid" />
+<a href="https://github.com/drkamel17/kamalvid/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=drkamel17/kamalvid" />
 </a>

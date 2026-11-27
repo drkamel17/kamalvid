@@ -24,4 +24,4 @@ Designed for indie hackers, founders, developer relations (DevRel) teams, and co
 
 ## Resources & Links
 *   **Official Website:** https://openvid.dev
-*   **GitHub Repository:** https://github.com/CristianOlivera1/openvid
+*   **GitHub Repository:** https://github.com/drkamel17/kamalvid

@@ -120,7 +120,7 @@ export function MobileMenu() {
               </Link>
 
               <a
-                href="https://github.com/CristianOlivera1/openvid"
+                href="https://github.com/drkamel17/kamalvid"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={closeMenu}

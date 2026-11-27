@@ -93,9 +93,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     category: "design tool",
     manifest: "/site.webmanifest",
     authors: [
-      { name: "Cristian Olivera", url: "https://github.com/CristianOlivera1" },
+      { name: "Kamalvid", url: "https://github.com/drkamel17" },
     ],
-    creator: "Cristian Olivera",
+    creator: "Kamalvid",
     publisher: "Kamalvid",
     icons: {
       icon: [

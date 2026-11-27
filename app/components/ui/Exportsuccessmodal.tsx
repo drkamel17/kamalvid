@@ -81,7 +81,7 @@ export function ExportSuccessModal({
   onClose,
   mediaType = "video",
   fileName,
-  githubUrl = "https://github.com/CristianOlivera1/openvid",
+  githubUrl = "https://github.com/drkamel17/kamalvid",
 }: ExportSuccessModalProps) {
   const t = useTranslations("exportSuccess");
   const isClient = useIsClient();

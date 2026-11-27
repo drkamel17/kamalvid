@@ -98,7 +98,7 @@ export default function DailyTipEmail({ firstName }: DailyTipEmailProps) {
                                 </Column>
                                 <Column align="right">
                                     <Link
-                                        href="https://github.com/CristianOlivera1/openvid"
+                                        href="https://github.com/drkamel17/kamalvid"
                                         className="text-[#6b7280] text-[13px] underline-offset-4 hover:text-[#374151] transition-colors"
                                     >
                                         GitHub
