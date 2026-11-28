@@ -74,47 +74,6 @@
 
 ---
 
-## Screenshots
-
-<img width="1091" height="480" alt="zoom" src="https://github.com/user-attachments/assets/b163c6a6-7946-47a5-9c21-b0b5c1c9c836" />
-
-
-<table width="100%">
-  <tr>
-    <td width="60%">
-        <img
-          src="https://github.com/user-attachments/assets/82a82dc8-ce81-4d78-829e-12c9ef096758"
-          alt="FreeCut multi-track timeline"
-          width="100%"
-        />
-    </td>
-    <td width="40%">
-      <img
-        src="https://github.com/user-attachments/assets/9053805f-aa96-4a45-8c0e-cddd46df5406"
-        alt="Frame 1116606751"
-        width="100%"
-      />
-    </td>
-  </tr>
-  <tr>
-    <td width="60%">
-      <img
-        src="https://github.com/user-attachments/assets/a22c3d1b-a3d3-4934-ad6a-2c2542fd6206"
-        alt="Frame 1116606753"
-        width="100%"
-      />
-    </td>
-    <td width="40%">
-     <img
-        src="https://github.com/user-attachments/assets/28ce5648-4085-4503-ac68-d8224f7bcccb"
-        alt="Frame 1116606752"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
-
----
 
 ## Technology
 
