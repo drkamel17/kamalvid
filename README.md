@@ -9,9 +9,6 @@
 [![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)](https://threejs.org)
 </div>
 
-<div align="center">
-   <img width="952" height="550" alt="poindeo-video-speed_1 5x_1787010609273 (1) (1)" src="https://github.com/user-attachments/assets/90c23e69-a542-4887-ab4c-955e6e39e981" />
-</div>
 
 ## Features
 
